@@ -9,6 +9,7 @@ import { GiftScene } from "@/components/scenes/GiftScene";
 import { BirthdayScene } from "@/components/scenes/BirthdayScene";
 import { StoryScene } from "@/components/scenes/StoryScene";
 import { AboutHerScene } from "@/components/scenes/AboutHerScene";
+import { GameScene } from "@/components/scenes/GameScene";
 import { LetterScene } from "@/components/scenes/LetterScene";
 import { FinaleScene } from "@/components/scenes/FinaleScene";
 
@@ -83,6 +84,9 @@ export function ExperienceShell() {
           )}
           {currentScene === "about-her" && (
             <AboutHerScene key="about-her" onContinue={goNext} />
+          )}
+          {currentScene === "game" && (
+            <GameScene key="game" onContinue={goNext} />
           )}
           {currentScene === "letter" && (
             <LetterScene key="letter" onContinue={goNext} />

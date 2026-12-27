@@ -209,7 +209,7 @@ export function AboutHerScene({ onContinue }: AboutHerSceneProps) {
       {/* Bottom CTA */}
       <div className="relative z-10 pb-2">
         <PrimaryButton variant="rose" onClick={onContinue} className="px-9">
-          Baca surat dariku
+          Main game kecil dulu
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </PrimaryButton>
       </div>

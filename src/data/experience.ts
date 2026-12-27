@@ -3,6 +3,7 @@ export type SceneId =
   | "birthday"
   | "story"
   | "about-her"
+  | "game"
   | "letter"
   | "finale";
 
@@ -17,6 +18,7 @@ export const SCENES: SceneMeta[] = [
   { id: "birthday", label: "Selamat Ulang Tahun", theme: "light" },
   { id: "story", label: "Our Little Story", theme: "light" },
   { id: "about-her", label: "How I Admire You", theme: "light" },
+  { id: "game", label: "Tangkap Hati", theme: "dark" },
   { id: "letter", label: "Surat Untukmu", theme: "light" },
   { id: "finale", label: "Always You", theme: "dark" },
 ];
