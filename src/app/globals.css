@@ -334,19 +334,13 @@ a:focus-visible {
   border-radius: 9999px;
 }
 
+/* Keep gentle motion alive even when OS animation effects are toggled off (no flashing). */
 @media (prefers-reduced-motion: reduce) {
-  .petal-node,
-  .dust-node,
-  .halo-pulse,
-  .gentle-bob,
-  .shimmer-gold,
-  .sunburst-spin,
-  .ring-pulse,
-  .ken-burns,
-  .vinyl-spin,
-  .eq-bar,
-  .sheen-sweep::after {
-    animation: none !important;
+  .petal-node {
+    animation-duration: 22s !important;
+  }
+  .sunburst-spin {
+    animation-duration: 58s !important;
   }
 }
 

@@ -129,10 +129,10 @@ export function MusicController({
         />
 
         {isPlaying ? (
-          <span className="hidden h-3 items-end gap-[2px] sm:flex" aria-hidden="true">
-            <span className="eq-bar w-[2px] rounded-full bg-[#ff70b2]" style={{ animationDelay: "0s" }} />
-            <span className="eq-bar w-[2px] rounded-full bg-[#ff70b2]" style={{ animationDelay: "0.22s" }} />
-            <span className="eq-bar w-[2px] rounded-full bg-[#ff70b2]" style={{ animationDelay: "0.4s" }} />
+          <span className="hidden h-3.5 items-end gap-[2.5px] sm:flex" aria-hidden="true">
+            <span className="eq-bar min-h-[4px] w-[2.5px] rounded-full bg-[#ff70b2]" style={{ animationDelay: "0s" }} />
+            <span className="eq-bar min-h-[4px] w-[2.5px] rounded-full bg-[#ff70b2]" style={{ animationDelay: "0.22s" }} />
+            <span className="eq-bar min-h-[4px] w-[2.5px] rounded-full bg-[#ff70b2]" style={{ animationDelay: "0.4s" }} />
           </span>
         ) : (
           <span className="hidden text-[11px] font-medium tracking-[0.03em] sm:inline">

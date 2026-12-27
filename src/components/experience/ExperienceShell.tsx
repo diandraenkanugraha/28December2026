@@ -53,7 +53,7 @@ export function ExperienceShell() {
   }, []);
 
   return (
-    <MotionConfig reducedMotion="user">
+    <MotionConfig reducedMotion="never">
       <main
         className="viewport-shell"
         data-paused={isPaused ? "true" : "false"}

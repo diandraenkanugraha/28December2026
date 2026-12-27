@@ -21,6 +21,8 @@ export function MatrixRainBg() {
     const prefersReduced = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
+    // shortcut: keep gentle falling rain even on OS reduced-motion so Windows battery/visual-effect defaults do not freeze the gift hero.
+    const speedFactor = prefersReduced ? 0.65 : 1;
 
     let rafId = 0;
     let width = 0;
@@ -79,11 +81,6 @@ export function MatrixRainBg() {
 
     resize();
 
-    if (prefersReduced) {
-      window.addEventListener("resize", resize);
-      return () => window.removeEventListener("resize", resize);
-    }
-
     const draw = (time: number) => {
       if (document.hidden) {
         rafId = requestAnimationFrame(draw);
@@ -95,7 +92,8 @@ export function MatrixRainBg() {
       }
       lastTime = time;
 
-      ctx.fillStyle = "rgba(22, 4, 11, 0.09)";
+      // Slightly brighter glowing trail heads so motion reads immediately on every screen
+      ctx.fillStyle = "rgba(18, 3, 9, 0.08)";
       ctx.fillRect(0, 0, width, height);
 
       const colWidth = fontSize * 1.15;
@@ -134,7 +132,7 @@ export function MatrixRainBg() {
           ctx.fillText(ch2, x, y2);
         }
 
-        drops[i] += speeds[i] * 3.0;
+        drops[i] += speeds[i] * 3.0 * speedFactor;
         if (y > height + fontSize * 4 && Math.random() > 0.88) {
           drops[i] = -Math.floor(Math.random() * 8);
         }
