@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+.vercel
+.env*
+npm-debug.log*
+*.tsbuildinfo
+next-env.d.ts
+.playwright-mcp
+
+# Raw source duplicates (optimized/curated copies live in public/assets/)
+/foto/
+/video/
+/*.mp3
